@@ -90,7 +90,7 @@ body{font-family:'Poppins',sans-serif;background:#fff;color:var(--negro);overflo
 .bonus-item{background:#fff;border:1.5px solid #e8f5e9;border-radius:16px;padding:20px 24px;display:flex;gap:16px;align-items:flex-start;transition:box-shadow .2s,border-color .2s}
 .bonus-item:hover{box-shadow:0 6px 24px rgba(18,140,126,.1);border-color:var(--g3)}
 .bonus-item.main-item{border-color:var(--g2);background:linear-gradient(135deg,rgba(7,94,84,.03),rgba(37,211,102,.04))}
-.bonus-num{background:linear-gradient(135deg,var(--g1),var(--g3));color:#fff;font-family:'Bebas Neue',sans-serif;font-size:1.3rem;width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.bonus-num{width:44px;height:44px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .bonus-content h4{font-size:1rem;font-weight:800;color:var(--negro);margin-bottom:4px}
 .bonus-content h4 span{color:var(--gris);font-weight:500;font-size:.85rem;text-decoration:line-through;margin-left:6px}
 .bonus-content p{font-size:.88rem;color:var(--gris);line-height:1.5}
@@ -112,7 +112,7 @@ body{font-family:'Poppins',sans-serif;background:#fff;color:var(--negro);overflo
 .steps{display:flex;flex-direction:column;gap:0;max-width:600px;margin:0 auto;position:relative}
 .steps::before{content:'';position:absolute;left:28px;top:40px;bottom:40px;width:2px;background:linear-gradient(180deg,var(--g3),var(--g2));z-index:0}
 .step{display:flex;gap:20px;align-items:flex-start;padding:20px 0;position:relative;z-index:1}
-.step-num{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--g1),var(--g3));color:#fff;font-family:'Bebas Neue',sans-serif;font-size:1.6rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 4px 20px rgba(37,211,102,.3)}
+.step-num{width:52px;height:52px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .step-content h4{font-size:1.05rem;font-weight:800;color:var(--negro);margin-bottom:4px}
 .step-content p{font-size:.88rem;color:var(--gris);line-height:1.6}
 .step-time{display:inline-block;background:var(--g4);color:var(--g1);font-size:.72rem;font-weight:800;padding:2px 10px;border-radius:20px;margin-top:6px}
@@ -189,21 +189,125 @@ body{font-family:'Poppins',sans-serif;background:#fff;color:var(--negro);overflo
 /* FOOTER */
 footer{background:var(--negro);padding:28px 20px;text-align:center;color:rgba(255,255,255,.3);font-size:.78rem;line-height:1.8}
 
-/* WHATSAPP FLOAT */
-.wa-float{position:fixed;bottom:24px;right:24px;width:56px;height:56px;background:linear-gradient(135deg,var(--g2),var(--g3));border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(37,211,102,.4);cursor:pointer;z-index:999;transition:transform .2s}
-.wa-float:hover{transform:scale(1.1)}
-.wa-float svg{width:30px;height:30px;fill:#fff}
+
 
 /* SOCIAL PROOF BAR */
 .social-bar{background:var(--g4);padding:12px 20px;text-align:center;font-size:.82rem;color:var(--g1);font-weight:700;border-bottom:2px solid rgba(37,211,102,.3)}
 
-/* RESPONSIVE */
+/* RESPONSIVE MOBILE */
 @media(max-width:600px){
-  .pain-grid{grid-template-columns:1fr}
-  .compare-header div,.compare-row div{font-size:.78rem;padding:10px 10px}
-  .total-value{flex-direction:column;text-align:center}
-  .price-row{flex-direction:column;align-items:flex-start;gap:6px}
+  /* GLOBAL */
+  .container{padding:0 16px}
+  section{padding:48px 0 !important}
+
+  /* TOPBAR */
+  .topbar{font-size:.72rem;padding:8px 12px;line-height:1.5}
+  .social-bar{font-size:.75rem;padding:10px 12px}
+
+  /* HERO */
+  .hero{padding:44px 16px 52px !important}
+  .hero-attention{font-size:.7rem;padding:6px 14px;margin-bottom:16px}
+  .hero h1{font-size:3rem;margin-bottom:8px}
+  .hero h2{font-size:.92rem;margin-bottom:0;line-height:1.6}
+  .hero-stats{flex-direction:column;gap:10px;margin:24px 0}
+  .stat-card{padding:16px 20px;display:flex;align-items:center;gap:16px;text-align:left;border-radius:12px}
+  .stat-num{font-size:2rem;line-height:1;flex-shrink:0}
+  .stat-label{font-size:.75rem;margin-top:0;text-align:left}
+  .scroll-indicator{margin-top:28px}
+
+  /* PAIN */
+  .pain{padding:44px 16px !important}
+  .pain h2{font-size:1.9rem}
+  .pain-sub{font-size:.88rem;margin-bottom:28px}
+  .pain-grid{grid-template-columns:1fr;gap:10px}
+  .pain-item{padding:16px;border-radius:12px}
+  .pain-item p{font-size:.85rem}
+  .solution-bridge{padding:24px 20px;border-radius:16px;margin-top:32px}
+  .solution-bridge h3{font-size:1.4rem}
+  .solution-bridge p{font-size:.88rem}
+
+  /* IMPACT */
+  .impact{padding:44px 16px !important}
+  .impact h2{font-size:1.7rem}
+  .impact-sub{font-size:.85rem;margin-bottom:28px}
+  .compare-table{border-radius:14px}
+  .compare-header{font-size:.68rem}
+  .compare-header div{padding:10px 8px}
+  .compare-row div{padding:12px 8px;font-size:.8rem}
+  .compare-row .label{padding-left:10px;font-size:.78rem}
+  .savings-banner{padding:18px;border-radius:14px}
+  .savings-banner .amount{font-size:2.2rem}
+  .savings-banner p{font-size:.82rem}
+
+  /* PRODUCT */
+  .product{padding:44px 16px !important}
+  .product h2{font-size:1.7rem}
+  .product-sub{font-size:.88rem;margin-bottom:28px}
+  .bonus-item{padding:16px;gap:12px;border-radius:14px}
+  .bonus-num{width:36px;height:36px;font-size:1.1rem;border-radius:8px;flex-shrink:0}
+  .bonus-content h4{font-size:.9rem}
+  .bonus-content p{font-size:.82rem}
+  .bonus-checks span{font-size:.78rem}
+  .total-value{flex-direction:column;text-align:center;gap:10px;padding:20px;border-radius:14px}
+  .total-value .new{font-size:2rem}
+
+  /* HOW */
+  .how{padding:44px 16px !important}
+  .how h2{font-size:1.7rem}
+  .how-sub{font-size:.88rem;margin-bottom:32px}
   .steps::before{left:27px}
+  .step{gap:14px;padding:16px 0}
+  .step-num{width:48px;height:48px;font-size:1.3rem;flex-shrink:0}
+  .step-content h4{font-size:.95rem}
+  .step-content p{font-size:.83rem}
+
+  /* TESTIMONIALS */
+  .testimonials{padding:44px 16px !important}
+  .testimonials h2{font-size:1.7rem}
+  .testi-grid{grid-template-columns:1fr;gap:12px}
+  .testi-card{padding:18px;border-radius:14px}
+  .testi-card p{font-size:.83rem}
+  .testi-author{font-size:.8rem}
+
+  /* PRICE */
+  .price{padding:44px 16px !important}
+  .price h2{font-size:1.7rem}
+  .price-sub{font-size:.88rem;margin-bottom:28px}
+  .price-card{padding:24px 20px;border-radius:20px}
+  .best-value{font-size:.65rem;padding:4px 10px;top:16px;right:16px}
+  .price-title{font-size:1.1rem;margin-bottom:16px}
+  .price-includes .item{font-size:.83rem;gap:8px}
+  .price-includes .item .val{font-size:.75rem}
+  .price-row{flex-direction:column;gap:4px}
+  .price-main .amount{font-size:3.2rem}
+  .price-main .currency{font-size:1.2rem}
+  .price-saving{font-size:.8rem;padding:8px 14px}
+  .btn-main{font-size:1rem !important;padding:16px 24px !important;border-radius:40px}
+  .guarantee{padding:14px;gap:10px;border-radius:10px}
+  .guarantee p{font-size:.78rem}
+  .payment-methods{font-size:.75rem}
+  .payment-methods span{display:block;margin:3px 0}
+
+  /* FAQ */
+  .faq{padding:44px 16px !important}
+  .faq h2{font-size:1.7rem}
+  .faq-sub{font-size:.88rem;margin-bottom:28px}
+  .faq-q{font-size:.88rem;padding:16px 18px}
+  .faq-a p{font-size:.83rem;padding-bottom:14px}
+
+  /* FINAL CTA */
+  .final-cta{padding:52px 16px !important}
+  .final-cta h2{font-size:2rem}
+  .final-cta p{font-size:.9rem;margin-bottom:28px}
+  .urgency{font-size:.76rem;padding:7px 16px}
+  .timer{gap:8px;margin-bottom:28px}
+  .timer-num{font-size:2rem;padding:10px 12px;min-width:52px;border-radius:8px}
+  .timer-label{font-size:.62rem}
+  .timer-sep{font-size:1.6rem;padding-top:8px}
+
+  /* WHATSAPP */
+  .wa-float{width:50px;height:50px;bottom:16px;right:16px}
+  .wa-float svg{width:26px;height:26px}
 }
 
 /* ANIMATIONS */
@@ -230,14 +334,17 @@ footer{background:var(--negro);padding:28px 20px;text-align:center;color:rgba(25
     <h2 class="fade-up delay-1">...sin tener que pasar los próximos 20 años de tu vida regalándole tu sueldo al banco</h2>
     <div class="hero-stats fade-up delay-2">
       <div class="stat-card">
+        <div style="margin-bottom:8px"><svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="hg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#25D366"/><stop offset="100%" stop-color="#075E54"/></linearGradient><filter id="hshadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#075E54" flood-opacity="0.4"/></filter></defs><g filter="url(#hshadow)"><polygon points="24,6 42,22 38,22 38,40 28,40 28,30 20,30 20,40 10,40 10,22 6,22" fill="url(#hg1)"/><rect x="20" y="30" width="8" height="10" rx="1" fill="#075E54"/><rect x="21" y="31" width="6" height="5" rx="1" fill="#DCF8C6" opacity="0.6"/><polygon points="24,6 36,18 12,18" fill="#DCF8C6" opacity="0.2"/></g></svg></div>
         <div class="stat-num">7</div>
         <div class="stat-label">Años pagando<br>(con plantilla)</div>
       </div>
       <div class="stat-card">
+        <div style="margin-bottom:8px"><svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="cg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#d97706"/></linearGradient><filter id="cshadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#d97706" flood-opacity="0.4"/></filter></defs><g filter="url(#cshadow)"><circle cx="24" cy="24" r="18" fill="url(#cg1)"/><circle cx="24" cy="24" r="16" fill="none" stroke="#fff" stroke-width="1" opacity="0.2"/><line x1="24" y1="24" x2="24" y2="13" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><line x1="24" y1="24" x2="31" y2="28" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="24" r="2.5" fill="#fff"/><circle cx="24" cy="10" r="1.5" fill="#fef3c7" opacity="0.6"/><circle cx="38" cy="24" r="1.5" fill="#fef3c7" opacity="0.6"/></g></svg></div>
         <div class="stat-num">20</div>
         <div class="stat-label">Años pagando<br>(camino lento)</div>
       </div>
       <div class="stat-card">
+        <div style="margin-bottom:8px"><svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="savg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#25D366"/><stop offset="100%" stop-color="#075E54"/></linearGradient><filter id="savshadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#075E54" flood-opacity="0.4"/></filter></defs><g filter="url(#savshadow)"><path d="M8 20 Q8 10 18 8 L30 8 Q42 8 42 20 L42 32 Q42 40 36 42 L30 44 Q24 46 20 42 L14 40 Q8 36 8 32 Z" fill="url(#savg1)"/><circle cx="18" cy="22" r="4" fill="#DCF8C6" opacity="0.5"/><path d="M28 16 Q36 16 36 24 Q36 30 28 32 L28 35 L24 35 L24 32 Q18 30 18 26 L22 26 Q22 29 26 29 Q30 29 30 26 Q30 23 26 22 Q20 20 20 16 Q20 12 24 11 L24 8 L28 8 L28 11 Q32 12 34 16 L30 16 Q30 14 27 14 Q24 14 24 16 Q24 18 28 19 Z" fill="#fff" opacity="0.9"/></g></svg></div>
         <div class="stat-num">$175M</div>
         <div class="stat-label">Ahorro real<br>en intereses</div>
       </div>
@@ -253,14 +360,14 @@ footer{background:var(--negro);padding:28px 20px;text-align:center;color:rgba(25
     <h2>El Dolor Real de<br>Tener una Hipoteca</h2>
     <p class="pain-sub">Cada mes pagas puntual… y la deuda sigue igual. Esto no es tu culpa — así está diseñado el sistema bancario.</p>
     <div class="pain-grid">
-      <div class="pain-item"><span class="icon">😤</span><p>Llevas años pagando y el saldo de tu deuda sigue igualitico</p></div>
-      <div class="pain-item"><span class="icon">💸</span><p>Sientes que le regalas tu sueldo al banco cada mes sin ver avance</p></div>
-      <div class="pain-item"><span class="icon">😰</span><p>No sabes si podrás liberarte de esta deuda antes de que llegue la vejez</p></div>
-      <div class="pain-item"><span class="icon">🤯</span><p>Nadie te explica cómo funcionan realmente los intereses de tu crédito</p></div>
+      <div class="pain-item"><span class="icon"><svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="wg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ef4444"/><stop offset="100%" stop-color="#b91c1c"/></linearGradient><filter id="wshadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#b91c1c" flood-opacity="0.4"/></filter></defs><g filter="url(#wshadow)"><polygon points="24,5 44,41 4,41" fill="url(#wg1)"/><polygon points="24,5 44,41 4,41" fill="#fca5a5" opacity="0.12"/><rect x="22" y="18" width="4" height="13" rx="2" fill="#fff"/><circle cx="24" cy="35" r="2.5" fill="#fff"/></g></svg></span><p>Llevas años pagando y el saldo de tu deuda sigue igualitico</p></div>
+      <div class="pain-item"><span class="icon"><svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="mg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#25D366"/><stop offset="100%" stop-color="#075E54"/></linearGradient><filter id="mshadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#075E54" flood-opacity="0.4"/></filter></defs><g filter="url(#mshadow)"><ellipse cx="24" cy="30" rx="14" ry="12" fill="url(#mg1)"/><ellipse cx="21" cy="27" rx="5" ry="4" fill="#DCF8C6" opacity="0.25"/><path d="M20 14 Q24 9 28 14 L27 18 Q24 15 21 18 Z" fill="#128C7E"/><text x="24" y="34" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff" font-family="Arial">$</text></g></svg></span><p>Sientes que le regalas tu sueldo al banco cada mes sin ver avance</p></div>
+      <div class="pain-item"><span class="icon"><svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="cg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#d97706"/></linearGradient><filter id="cshadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#d97706" flood-opacity="0.4"/></filter></defs><g filter="url(#cshadow)"><circle cx="24" cy="24" r="18" fill="url(#cg1)"/><circle cx="24" cy="24" r="16" fill="none" stroke="#fff" stroke-width="1" opacity="0.2"/><line x1="24" y1="24" x2="24" y2="13" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><line x1="24" y1="24" x2="31" y2="28" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="24" r="2.5" fill="#fff"/><circle cx="24" cy="10" r="1.5" fill="#fef3c7" opacity="0.6"/><circle cx="38" cy="24" r="1.5" fill="#fef3c7" opacity="0.6"/></g></svg></span><p>No sabes si podrás liberarte de esta deuda antes de que llegue la vejez</p></div>
+      <div class="pain-item"><span class="icon"><svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="llg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#d97706"/></linearGradient><filter id="llshadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#d97706" flood-opacity="0.5"/></filter></defs><g filter="url(#llshadow)"><polygon points="28,4 14,26 22,26 18,44 34,22 26,22" fill="url(#llg1)"/><polygon points="28,4 22,16 26,16 24,4" fill="#fef3c7" opacity="0.4"/></g></svg></span><p>Nadie te explica cómo funcionan realmente los intereses de tu crédito</p></div>
     </div>
     <div class="solution-bridge">
       <h3>Existe una Estrategia que los Bancos Prefieren que No Conozcas</h3>
-      <p>Usando el flujo de caja que ya tienes — sin necesitar ahorros millonarios — puedes reducir tu hipoteca de 20 años a 7-10 años. La Plantilla Hipoteca Inteligente te muestra exactamente cómo.</p>
+      <p>Usando una estrategia simple para organizar tus finanzas — sin necesitar ahorros millonarios — puedes reducir tu hipoteca de 20 años a 10 años o menos. La Plantilla Hipoteca Inteligente te muestra exactamente cómo.</p>
     </div>
   </div>
 </section>
@@ -270,27 +377,22 @@ footer{background:var(--negro);padding:28px 20px;text-align:center;color:rgba(25
   <div class="container">
     <div class="tag">El Impacto Matemático Real</div>
     <h2>Crédito de $150 Millones a 20 Años</h2>
-    <p class="impact-sub">Resultados reales comparando los 3 escenarios del sistema</p>
+    <p class="impact-sub">La diferencia entre seguir igual y aplicar el método</p>
     <div class="compare-table">
       <div class="compare-header">
         <div>Escenario</div>
         <div>Tiempo Pagando</div>
-        <div>Total Intereses</div>
+        <div>Total Intereses Pagados al Banco</div>
       </div>
       <div class="compare-row">
-        <div class="label">😴 Sin estrategia</div>
+        <div class="label" style="display:flex;align-items:center;gap:8px"><span style="flex-shrink:0"><svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="wg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ef4444"/><stop offset="100%" stop-color="#b91c1c"/></linearGradient><filter id="wshadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#b91c1c" flood-opacity="0.4"/></filter></defs><g filter="url(#wshadow)"><polygon points="24,5 44,41 4,41" fill="url(#wg1)"/><polygon points="24,5 44,41 4,41" fill="#fca5a5" opacity="0.12"/><rect x="22" y="18" width="4" height="13" rx="2" fill="#fff"/><circle cx="24" cy="35" r="2.5" fill="#fff"/></g></svg></span><span>Sin estrategia</span></div>
         <div class="bad">20 años</div>
         <div class="bad">$240.000.000</div>
       </div>
-      <div class="compare-row">
-        <div class="label">📈 Abonos extra</div>
-        <div class="good">12 años</div>
-        <div class="good">$120.000.000</div>
-      </div>
       <div class="compare-row highlight">
-        <div class="label">🏆 Línea de crédito</div>
-        <div class="good">7 años</div>
-        <div class="good">$65.000.000</div>
+        <div class="label" style="display:flex;align-items:center;gap:8px"><span style="flex-shrink:0"><svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="trg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#d97706"/></linearGradient><filter id="trshadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#d97706" flood-opacity="0.5"/></filter></defs><g filter="url(#trshadow)"><path d="M16 6 L32 6 L32 24 Q32 34 24 36 Q16 34 16 24 Z" fill="url(#trg1)"/><path d="M16 6 L32 6 L30 10 L18 10 Z" fill="#fef3c7" opacity="0.4"/><path d="M16 12 Q8 12 8 20 Q8 27 16 27" fill="none" stroke="#f59e0b" stroke-width="3.5" stroke-linecap="round"/><path d="M32 12 Q40 12 40 20 Q40 27 32 27" fill="none" stroke="#f59e0b" stroke-width="3.5" stroke-linecap="round"/><rect x="20" y="36" width="8" height="4" rx="1" fill="#d97706"/><rect x="15" y="40" width="18" height="4" rx="2" fill="url(#trg1)"/></g></svg></span><span>Con la plantilla</span></div>
+        <div class="good">10 años o menos</div>
+        <div class="good">$120.000.000</div>
       </div>
     </div>
     <div class="savings-banner">
@@ -304,11 +406,11 @@ footer{background:var(--negro);padding:28px 20px;text-align:center;color:rgba(25
 <section class="product">
   <div class="container">
     <div class="tag">Lo que recibes hoy</div>
-    <h2>Sistema Financiero Completo</h2>
+    <h2>Pack Hipoteca Inteligente</h2>
     <p class="product-sub">5 herramientas + 1 checklist exclusivo para que nunca puedas fallar</p>
     <div class="bonus-list">
       <div class="bonus-item main-item">
-        <div class="bonus-num">★</div>
+        <div class="bonus-num" style="background:none;padding:0"><svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="eg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#16a34a"/><stop offset="100%" stop-color="#14532d"/></linearGradient><filter id="eshadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#14532d" flood-opacity="0.5"/></filter></defs><g filter="url(#eshadow)"><rect x="8" y="4" width="32" height="40" rx="4" fill="url(#eg1)"/><rect x="8" y="4" width="32" height="14" rx="4" fill="#4ade80" opacity="0.15"/><rect x="13" y="21" width="9" height="2" rx="1" fill="#fff" opacity="0.9"/><rect x="26" y="21" width="9" height="2" rx="1" fill="#fff" opacity="0.9"/><rect x="13" y="28" width="9" height="2" rx="1" fill="#fff" opacity="0.7"/><rect x="26" y="28" width="9" height="2" rx="1" fill="#fff" opacity="0.7"/><rect x="13" y="35" width="9" height="2" rx="1" fill="#fff" opacity="0.5"/><rect x="26" y="35" width="5" height="2" rx="1" fill="#fff" opacity="0.5"/><rect x="13" y="9" width="16" height="6" rx="2" fill="#bbf7d0" opacity="0.9"/><text x="21" y="14" text-anchor="middle" font-size="6.5" font-weight="bold" fill="#14532d" font-family="Arial">EXCEL</text></g></svg></div>
         <div class="bonus-content">
           <h4>Plantilla Hipoteca Inteligente <span>$40.000</span></h4>
           <p>La herramienta principal. Compara los 3 escenarios en segundos y te muestra exactamente cuánto abonar para liberarte de tu hipoteca lo más rápido posible.</p>
@@ -320,9 +422,9 @@ footer{background:var(--negro);padding:28px 20px;text-align:center;color:rgba(25
         </div>
       </div>
       <div class="bonus-item">
-        <div class="bonus-num">2</div>
+        <div class="bonus-num" style="background:none;padding:0"><svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="chg1" x1="0%" y1="100%" x2="0%" y2="0%"><stop offset="0%" stop-color="#075E54"/><stop offset="100%" stop-color="#25D366"/></linearGradient><filter id="chshadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#075E54" flood-opacity="0.4"/></filter></defs><g filter="url(#chshadow)"><rect x="6" y="30" width="8" height="12" rx="2" fill="url(#chg1)" opacity="0.5"/><rect x="17" y="22" width="8" height="20" rx="2" fill="url(#chg1)" opacity="0.75"/><rect x="28" y="14" width="8" height="28" rx="2" fill="url(#chg1)"/><polyline points="10,26 21,18 32,10 38,6" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="38" cy="6" r="3" fill="#fbbf24"/><line x1="5" y1="42" x2="43" y2="42" stroke="#075E54" stroke-width="2" stroke-linecap="round"/></g></svg></div>
         <div class="bonus-content">
-          <h4>Plantilla Comparador de Cuotas <span>$35.000</span></h4>
+          <h4>Plantilla Comparador de Cuotas <span>$50.000</span> <span style="background:linear-gradient(135deg,#d97706,#fbbf24);color:#fff;font-size:.72rem;padding:3px 10px;border-radius:20px;font-weight:800;vertical-align:middle">🎁 HOY GRATIS</span></h4>
           <p>Calcula cuántos meses tardas pagando solo el mínimo y ve el impacto real de un abono extra.</p>
           <div class="bonus-checks">
             <span>Cronograma mes a mes visual</span>
@@ -332,10 +434,10 @@ footer{background:var(--negro);padding:28px 20px;text-align:center;color:rgba(25
         </div>
       </div>
       <div class="bonus-item">
-        <div class="bonus-num">3</div>
+        <div class="bonus-num" style="background:none;padding:0"><svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="mg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#25D366"/><stop offset="100%" stop-color="#075E54"/></linearGradient><filter id="mshadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#075E54" flood-opacity="0.4"/></filter></defs><g filter="url(#mshadow)"><ellipse cx="24" cy="30" rx="14" ry="12" fill="url(#mg1)"/><ellipse cx="21" cy="27" rx="5" ry="4" fill="#DCF8C6" opacity="0.25"/><path d="M20 14 Q24 9 28 14 L27 18 Q24 15 21 18 Z" fill="#128C7E"/><text x="24" y="34" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff" font-family="Arial">$</text></g></svg></div>
         <div class="bonus-content">
-          <h4>Plantilla Maestro de Gastos <span>$35.000</span></h4>
-          <p>Descubre exactamente a dónde se fue cada peso y libera flujo de caja para tus abonos.</p>
+          <h4>Plantilla Maestro de Gastos — Finanzas Personales <span>$50.000</span> <span style="background:linear-gradient(135deg,#d97706,#fbbf24);color:#fff;font-size:.72rem;padding:3px 10px;border-radius:20px;font-weight:800;vertical-align:middle">🎁 HOY GRATIS</span></h4>
+          <p>Descubre exactamente a dónde se fue cada peso y organiza tus finanzas para liberar dinero extra cada mes.</p>
           <div class="bonus-checks">
             <span>Organiza tus finanzas en menos de 10 minutos</span>
             <span>Al final del mes sabrás qué pasó con tu dinero</span>
@@ -343,37 +445,44 @@ footer{background:var(--negro);padding:28px 20px;text-align:center;color:rgba(25
         </div>
       </div>
       <div class="bonus-item">
-        <div class="bonus-num">4</div>
+        <div class="bonus-num" style="background:none;padding:0"><svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="savg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#25D366"/><stop offset="100%" stop-color="#075E54"/></linearGradient><filter id="savshadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#075E54" flood-opacity="0.4"/></filter></defs><g filter="url(#savshadow)"><path d="M8 20 Q8 10 18 8 L30 8 Q42 8 42 20 L42 32 Q42 40 36 42 L30 44 Q24 46 20 42 L14 40 Q8 36 8 32 Z" fill="url(#savg1)"/><circle cx="18" cy="22" r="4" fill="#DCF8C6" opacity="0.5"/><path d="M28 16 Q36 16 36 24 Q36 30 28 32 L28 35 L24 35 L24 32 Q18 30 18 26 L22 26 Q22 29 26 29 Q30 29 30 26 Q30 23 26 22 Q20 20 20 16 Q20 12 24 11 L24 8 L28 8 L28 11 Q32 12 34 16 L30 16 Q30 14 27 14 Q24 14 24 16 Q24 18 28 19 Z" fill="#fff" opacity="0.9"/></g></svg></div>
         <div class="bonus-content">
-          <h4>Plantilla Plan de Ahorro <span>$30.000</span></h4>
+          <h4>Plantilla Plan de Ahorro <span>$50.000</span> <span style="background:linear-gradient(135deg,#d97706,#fbbf24);color:#fff;font-size:.72rem;padding:3px 10px;border-radius:20px;font-weight:800;vertical-align:middle">🎁 HOY GRATIS</span></h4>
           <p>Organiza tus metas de ahorro con el método Bola de Nieve y calcula exactamente cuánto interés ganarás.</p>
         </div>
       </div>
       <div class="bonus-item">
-        <div class="bonus-num">5</div>
+        <div class="bonus-num" style="background:none;padding:0"><svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="sg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#25D366"/><stop offset="100%" stop-color="#075E54"/></linearGradient><filter id="sshadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#075E54" flood-opacity="0.5"/></filter></defs><g filter="url(#sshadow)"><path d="M24 4 L40 10 L40 24 Q40 36 24 44 Q8 36 8 24 L8 10 Z" fill="url(#sg1)"/><path d="M24 4 L40 10 L38 14 Q32 10 24 10 Q16 10 10 14 L8 10 Z" fill="#DCF8C6" opacity="0.2"/><polyline points="16,24 22,30 32,18" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g></svg></div>
         <div class="bonus-content">
-          <h4>Plantilla Saneamiento de Crédito <span>$50.000</span></h4>
+          <h4>Plantilla Saneamiento de Crédito <span>$50.000</span> <span style="background:linear-gradient(135deg,#d97706,#fbbf24);color:#fff;font-size:.72rem;padding:3px 10px;border-radius:20px;font-weight:800;vertical-align:middle">🎁 HOY GRATIS</span></h4>
           <p>Conoce el orden óptimo para pagar tus deudas y ve exactamente cuánto interés ahorras.</p>
         </div>
       </div>
       <div class="bonus-item" style="border-color:#fbbf24;background:linear-gradient(135deg,#fffbeb,#fef9e7)">
-        <div class="bonus-num" style="background:linear-gradient(135deg,#d97706,#fbbf24)">🎁</div>
+        <div class="bonus-num" style="background:none;padding:0"><svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="clg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#d97706"/></linearGradient><filter id="clshadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#d97706" flood-opacity="0.4"/></filter></defs><g filter="url(#clshadow)"><rect x="8" y="4" width="32" height="40" rx="4" fill="url(#clg1)"/><rect x="8" y="4" width="32" height="12" rx="4" fill="#fef3c7" opacity="0.2"/><polyline points="13,17 16,20 22,14" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="25" y="15" width="11" height="2" rx="1" fill="#fff" opacity="0.9"/><polyline points="13,26 16,29 22,23" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="25" y="24" width="11" height="2" rx="1" fill="#fff" opacity="0.9"/><polyline points="13,35 16,38 22,32" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="25" y="33" width="7" height="2" rx="1" fill="#fff" opacity="0.7"/></g></svg></div>
         <div class="bonus-content">
-          <h4>BONO EXCLUSIVO: Checklist de Implementación Garantizada <span>$30.000</span></h4>
+          <h4>BONO EXCLUSIVO: Checklist de Implementación Garantizada <span>$50.000</span> <span style="background:linear-gradient(135deg,#d97706,#fbbf24);color:#fff;font-size:.72rem;padding:3px 10px;border-radius:20px;font-weight:800;vertical-align:middle">🎁 HOY GRATIS</span></h4>
           <p style="color:#92400e">Protocolo de 15 pasos para que nunca puedas fallar al aplicar el método. Lo recibes junto con las plantillas.</p>
+        </div>
+      </div>
+      <div class="bonus-item" style="border-color:#fbbf24;background:linear-gradient(135deg,#fffbeb,#fef9e7)">
+        <div class="bonus-num" style="background:none;padding:0"><svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="teg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#d97706"/></linearGradient><filter id="teshadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#d97706" flood-opacity="0.4"/></filter></defs><g filter="url(#teshadow)"><circle cx="24" cy="14" r="7" fill="url(#teg1)"/><path d="M12 44 Q12 30 24 30 Q36 30 36 44" fill="url(#teg1)"/><circle cx="10" cy="18" r="5" fill="#fbbf24" opacity="0.75"/><path d="M2 40 Q2 30 10 30 Q15 30 17 33" fill="#fbbf24" opacity="0.55"/><circle cx="38" cy="18" r="5" fill="#fbbf24" opacity="0.75"/><path d="M46 40 Q46 30 38 30 Q33 30 31 33" fill="#fbbf24" opacity="0.55"/></g></svg></div>
+        <div class="bonus-content">
+          <h4>Acceso Privado al Grupo de Soporte <span>$80.000</span> <span style="background:linear-gradient(135deg,#d97706,#fbbf24);color:#fff;font-size:.72rem;padding:3px 10px;border-radius:20px;font-weight:800;vertical-align:middle">🎁 HOY GRATIS</span></h4>
+          <p style="color:#92400e">¿Tienes dudas al aplicar el método? Un contador de nuestro equipo te responde directamente en el grupo. Nunca estarás solo en el proceso.</p>
         </div>
       </div>
     </div>
     <div class="total-value">
       <div>
-        <div class="label">Valor total del sistema</div>
-        <div class="old">$220.000</div>
+        <div class="label">Valor total del pack</div>
+        <div class="old">$430.000</div>
       </div>
       <div>
         <div style="color:rgba(255,255,255,.5);font-size:.8rem;margin-bottom:2px">Hoy pagas solo</div>
         <div class="new">$49.000</div>
       </div>
-      <div class="savings">Ahorras $171.000 (78% OFF)</div>
+      <div class="savings">Ahorras $381.000 (89% OFF)</div>
     </div>
   </div>
 </section>
@@ -388,7 +497,7 @@ footer{background:var(--negro);padding:28px 20px;text-align:center;color:rgba(25
     <p class="how-sub">Sin conocimientos de Excel. Sin necesitar millones ahorrados.</p>
     <div class="steps">
       <div class="step">
-        <div class="step-num">1</div>
+        <div class="step-num" style="background:none;box-shadow:none"><svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="llg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#d97706"/></linearGradient><filter id="llshadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#d97706" flood-opacity="0.5"/></filter></defs><g filter="url(#llshadow)"><polygon points="28,4 14,26 22,26 18,44 34,22 26,22" fill="url(#llg1)"/><polygon points="28,4 22,16 26,16 24,4" fill="#fef3c7" opacity="0.4"/></g></svg></div>
         <div class="step-content">
           <h4>Confirmas tu pago</h4>
           <p>Recibes acceso inmediato a tu página de descarga personal. Sin correos, sin esperas, sin complicaciones.</p>
@@ -396,7 +505,7 @@ footer{background:var(--negro);padding:28px 20px;text-align:center;color:rgba(25
         </div>
       </div>
       <div class="step">
-        <div class="step-num">2</div>
+        <div class="step-num" style="background:none;box-shadow:none"><svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="eg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#16a34a"/><stop offset="100%" stop-color="#14532d"/></linearGradient><filter id="eshadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#14532d" flood-opacity="0.5"/></filter></defs><g filter="url(#eshadow)"><rect x="8" y="4" width="32" height="40" rx="4" fill="url(#eg1)"/><rect x="8" y="4" width="32" height="14" rx="4" fill="#4ade80" opacity="0.15"/><rect x="13" y="21" width="9" height="2" rx="1" fill="#fff" opacity="0.9"/><rect x="26" y="21" width="9" height="2" rx="1" fill="#fff" opacity="0.9"/><rect x="13" y="28" width="9" height="2" rx="1" fill="#fff" opacity="0.7"/><rect x="26" y="28" width="9" height="2" rx="1" fill="#fff" opacity="0.7"/><rect x="13" y="35" width="9" height="2" rx="1" fill="#fff" opacity="0.5"/><rect x="26" y="35" width="5" height="2" rx="1" fill="#fff" opacity="0.5"/><rect x="13" y="9" width="16" height="6" rx="2" fill="#bbf7d0" opacity="0.9"/><text x="21" y="14" text-anchor="middle" font-size="6.5" font-weight="bold" fill="#14532d" font-family="Arial">EXCEL</text></g></svg></div>
         <div class="step-content">
           <h4>Descargas y abres en Excel o Google Sheets</h4>
           <p>Un clic para descargar. Solo escribes los datos de tu crédito en las celdas marcadas. No necesitas saber Excel — solo escribir.</p>
@@ -404,7 +513,7 @@ footer{background:var(--negro);padding:28px 20px;text-align:center;color:rgba(25
         </div>
       </div>
       <div class="step">
-        <div class="step-num">3</div>
+        <div class="step-num" style="background:none;box-shadow:none"><svg width="44" height="44" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="chg1" x1="0%" y1="100%" x2="0%" y2="0%"><stop offset="0%" stop-color="#075E54"/><stop offset="100%" stop-color="#25D366"/></linearGradient><filter id="chshadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#075E54" flood-opacity="0.4"/></filter></defs><g filter="url(#chshadow)"><rect x="6" y="30" width="8" height="12" rx="2" fill="url(#chg1)" opacity="0.5"/><rect x="17" y="22" width="8" height="20" rx="2" fill="url(#chg1)" opacity="0.75"/><rect x="28" y="14" width="8" height="28" rx="2" fill="url(#chg1)"/><polyline points="10,26 21,18 32,10 38,6" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="38" cy="6" r="3" fill="#fbbf24"/><line x1="5" y1="42" x2="43" y2="42" stroke="#075E54" stroke-width="2" stroke-linecap="round"/></g></svg></div>
         <div class="step-content">
           <h4>La plantilla hace todo por ti</h4>
           <p>En menos de 2 minutos tendrás tu plan completo: cuántos años le recortas a tu deuda, cuántos millones ahorras y exactamente cuánto abonar cada mes.</p>
@@ -423,28 +532,28 @@ footer{background:var(--negro);padding:28px 20px;text-align:center;color:rgba(25
     <p class="testimonials-sub">No te pedimos que confíes en nosotros — confía en ellos</p>
     <div class="testi-grid">
       <div class="testi-card">
-        <div class="stars">★★★★★</div>
+        <div class="stars" style="font-size:1.1rem">★★★★★</div>
         <p>"Estaba frustrado viendo que mi deuda seguía igual después de 4 años. Con esta plantilla organicé mis abonos y le bajé 5 años a mi crédito en el primer mes de uso."</p>
         <div class="testi-author">Carlos M.</div>
         <div class="testi-location">Bogotá, Colombia</div>
         <div class="testi-result">Ahorró 5 años de hipoteca</div>
       </div>
       <div class="testi-card">
-        <div class="stars">★★★★★</div>
+        <div class="stars" style="font-size:1.1rem">★★★★★</div>
         <p>"Creía que necesitaba millones ahorrados para abonar. Ahora sé exactamente cuánto dar extra cada mes para no regalarle mi sueldo al banco por 20 años."</p>
         <div class="testi-author">Andrea G.</div>
         <div class="testi-location">Medellín, Colombia</div>
         <div class="testi-result">Reducción de 8 años</div>
       </div>
       <div class="testi-card">
-        <div class="stars">★★★★★</div>
+        <div class="stars" style="font-size:1.1rem">★★★★★</div>
         <p>"Pensé que era muy complicado pero solo tardé 3 minutos en configurarla. Ver los números me dio un golpe de realidad y motivación al mismo tiempo."</p>
         <div class="testi-author">Rodrigo V.</div>
         <div class="testi-location">Cali, Colombia</div>
         <div class="testi-result">Setup en 3 minutos</div>
       </div>
       <div class="testi-card">
-        <div class="stars">★★★★★</div>
+        <div class="stars" style="font-size:1.1rem">★★★★★</div>
         <p>"El Escenario 3 con la línea de crédito me dejó sin palabras. Nunca imaginé que con mi sueldo actual pudiera pagar mi apartamento en 9 años."</p>
         <div class="testi-author">Marcela T.</div>
         <div class="testi-location">Bucaramanga, Colombia</div>
@@ -457,36 +566,81 @@ footer{background:var(--negro);padding:28px 20px;text-align:center;color:rgba(25
 <!-- PRICE -->
 <section class="price" id="precio">
   <div class="container">
-    <div class="tag" style="background:rgba(37,211,102,.15);color:var(--g3)">Oferta Única · Hoy</div>
-    <h2>Un Solo Precio.<br>Todo el Sistema.</h2>
-    <p class="price-sub">Sin suscripciones, sin cobros ocultos, acceso de por vida</p>
-    <div class="price-card">
+
+    <!-- PRECIO GRANDE ARRIBA -->
+    <div style="text-align:center;margin-bottom:28px">
+      <p style="color:rgba(255,255,255,.55);font-size:.9rem;margin-bottom:6px">Accede hoy por solo</p>
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:clamp(3.5rem,12vw,5.5rem);color:var(--g3);line-height:1;letter-spacing:1px">$49.000</div>
+      <p style="color:rgba(255,255,255,.4);font-size:.82rem;margin-top:4px">Único pago · Sin suscripción · Acceso de por vida</p>
+    </div>
+
+    <!-- CONTEXTO -->
+    <div style="background:rgba(255,255,255,.05);border:1px solid rgba(37,211,102,.15);border-radius:14px;padding:20px 22px;max-width:520px;margin:0 auto 32px;text-align:center">
+      <p style="color:rgba(255,255,255,.8);font-size:.9rem;line-height:1.7">Por menos de lo que cuesta una salida a comer, puedes tener el Pack Hipoteca Inteligente que te muestra <strong style="color:#fff">exactamente cómo pagarle años menos de intereses al banco</strong> — con tu mismo sueldo de hoy.</p>
+    </div>
+
+    <!-- CARD OFERTA -->
+    <div class="price-card" style="max-width:520px">
       <div class="best-value">MEJOR VALOR</div>
-      <div class="price-title">SISTEMA FINANCIERO COMPLETO</div>
-      <div class="price-includes">
-        <div class="item">Plantilla Hipoteca Inteligente <span class="val">$40.000</span></div>
-        <div class="item">Plantilla Comparador de Cuotas <span class="val">$35.000</span></div>
-        <div class="item">Plantilla Maestro de Gastos <span class="val">$35.000</span></div>
-        <div class="item">Plantilla Plan de Ahorro <span class="val">$30.000</span></div>
-        <div class="item">Plantilla Saneamiento de Crédito <span class="val">$50.000</span></div>
-        <div class="item" style="color:var(--g3)">🎁 Checklist Anti-Fracaso EXCLUSIVO <span class="val">$30.000</span></div>
+      <div class="price-title">✅ Esto es todo lo que obtienes HOY</div>
+
+      <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:24px">
+        <div style="display:flex;justify-content:space-between;align-items:center;font-size:.9rem;color:rgba(255,255,255,.85);padding:10px 0;border-bottom:1px solid rgba(255,255,255,.07)">
+          <span>✔ Plantilla Hipoteca Inteligente</span>
+          <span style="color:var(--g3);font-weight:700;white-space:nowrap;margin-left:12px">(Valor $40.000)</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;font-size:.9rem;color:rgba(255,255,255,.85);padding:10px 0;border-bottom:1px solid rgba(255,255,255,.07)">
+          <span>✔ Plantilla Comparador de Cuotas <span style="background:linear-gradient(135deg,#d97706,#fbbf24);color:#fff;font-size:.7rem;padding:2px 8px;border-radius:20px;font-weight:800;margin-left:6px">🎁 HOY GRATIS</span></span>
+          <span style="color:var(--g3);font-weight:700;white-space:nowrap;margin-left:12px">(Valor $50.000)</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;font-size:.9rem;color:rgba(255,255,255,.85);padding:10px 0;border-bottom:1px solid rgba(255,255,255,.07)">
+          <span>✔ Plantilla Maestro de Gastos — Finanzas Personales <span style="background:linear-gradient(135deg,#d97706,#fbbf24);color:#fff;font-size:.7rem;padding:2px 8px;border-radius:20px;font-weight:800;margin-left:6px">🎁 HOY GRATIS</span></span>
+          <span style="color:var(--g3);font-weight:700;white-space:nowrap;margin-left:12px">(Valor $50.000)</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;font-size:.9rem;color:rgba(255,255,255,.85);padding:10px 0;border-bottom:1px solid rgba(255,255,255,.07)">
+          <span>✔ Plantilla Plan de Ahorro <span style="background:linear-gradient(135deg,#d97706,#fbbf24);color:#fff;font-size:.7rem;padding:2px 8px;border-radius:20px;font-weight:800;margin-left:6px">🎁 HOY GRATIS</span></span>
+          <span style="color:var(--g3);font-weight:700;white-space:nowrap;margin-left:12px">(Valor $50.000)</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;font-size:.9rem;color:rgba(255,255,255,.85);padding:10px 0;border-bottom:1px solid rgba(255,255,255,.07)">
+          <span>✔ Plantilla Saneamiento de Crédito <span style="background:linear-gradient(135deg,#d97706,#fbbf24);color:#fff;font-size:.7rem;padding:2px 8px;border-radius:20px;font-weight:800;margin-left:6px">🎁 HOY GRATIS</span></span>
+          <span style="color:var(--g3);font-weight:700;white-space:nowrap;margin-left:12px">(Valor $50.000)</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;font-size:.9rem;color:#fbbf24;padding:10px 0">
+          <span>🎁 Checklist Anti-Fracaso EXCLUSIVO <span style="background:linear-gradient(135deg,#d97706,#fbbf24);color:#fff;font-size:.7rem;padding:2px 8px;border-radius:20px;font-weight:800;margin-left:6px">HOY GRATIS</span></span>
+          <span style="color:#fbbf24;font-weight:700;white-space:nowrap;margin-left:12px">(Valor $50.000)</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;font-size:.9rem;color:#fbbf24;padding:10px 0">
+          <span>👥 Acceso Privado al Grupo de Soporte <span style="background:linear-gradient(135deg,#d97706,#fbbf24);color:#fff;font-size:.7rem;padding:2px 8px;border-radius:20px;font-weight:800;margin-left:6px">HOY GRATIS</span><br><span style="font-size:.78rem;color:rgba(255,255,255,.5);font-weight:400">¿Tienes dudas? Un contador de nuestro equipo te responde</span></span>
+          <span style="color:#fbbf24;font-weight:700;white-space:nowrap;margin-left:12px">(Valor $80.000)</span>
+        </div>
       </div>
-      <hr class="price-divider">
-      <div class="price-row">
-        <div class="was">Valor normal: <span>$220.000</span></div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;font-size:.9rem;color:#fbbf24;padding:10px 0">
+          <span>👥 Acceso Privado al Grupo de Soporte <span style="background:linear-gradient(135deg,#d97706,#fbbf24);color:#fff;font-size:.7rem;padding:2px 8px;border-radius:20px;font-weight:800;margin-left:6px">HOY GRATIS</span><br><span style="font-size:.78rem;color:rgba(255,255,255,.5);font-weight:400">Un contador de nuestro equipo responde tus dudas</span></span>
+          <span style="color:#fbbf24;font-weight:700;white-space:nowrap;margin-left:12px">(Valor $80.000)</span>
+        </div>
+
+      <!-- VALOR TOTAL -->
+      <div style="text-align:center;margin-bottom:16px">
+        <p style="color:rgba(255,255,255,.45);font-size:.88rem;margin-bottom:4px">Valor Total:</p>
+        <p style="font-family:'Bebas Neue',sans-serif;font-size:2.2rem;color:rgba(255,255,255,.4);text-decoration:line-through;line-height:1">$430.000</p>
       </div>
-      <div class="price-main">
-        <span class="currency">$</span>
-        <span class="amount">49.000</span>
-        <span class="period">único pago</span>
+
+      <!-- PRECIO FINAL -->
+      <div style="text-align:center;margin-bottom:20px">
+        <p style="color:rgba(255,255,255,.6);font-size:.88rem;margin-bottom:2px">Hoy Solo</p>
+        <div style="font-family:'Bebas Neue',sans-serif;font-size:clamp(3rem,10vw,4.5rem);color:var(--g3);line-height:1">$49.000</div>
+        <p style="color:rgba(255,255,255,.4);font-size:.78rem;margin-top:4px">Único pago · Sin cobros mensuales</p>
       </div>
-      <div class="price-saving">🎉 Ahorras $171.000 hoy — 78% de descuento</div>
-      <a href="#" class="btn-main" style="width:100%;display:block">👉 SÍ, QUIERO EL SISTEMA COMPLETO</a>
-      <div class="guarantee">
+
+      <a href="https://wa.me/573195122754?text=Hola%2C+quiero+pagar+mi+casa+en+poco+tiempo%2C+quiero+la+plantilla+inteligente+de+excel+por+49mil+pesos" target="_blank" class="btn-main" style="width:100%;display:block;font-size:1.05rem;padding:18px 24px">👉 ¡SÍ! QUIERO EL SISTEMA COMPLETO AHORA</a>
+      <p style="text-align:center;color:rgba(255,255,255,.35);font-size:.76rem;margin-top:10px">¡Dame acceso inmediato al Pack Hipoteca Inteligente por solo $49.000!</p>
+
+      <div class="guarantee" style="margin-top:20px">
         <div class="icon">🛡️</div>
-        <p><strong>Garantía Total 30 Días</strong>Si sientes que la plantilla no te mostró con claridad cómo ahorrarle años a tu deuda, te devolvemos el 100% sin preguntas.</p>
+        <p><strong>Garantía Total 30 Días</strong>Si sientes que las plantillas no te mostraron cómo ahorrarle años a tu deuda, te devolvemos el 100% sin preguntas.</p>
       </div>
-      <div class="payment-methods">
+      <div class="payment-methods" style="margin-top:16px">
         <span>💳 Tarjeta Débito/Crédito</span>
         <span>🏦 Bancolombia</span>
         <span>🏦 Davivienda</span>
@@ -547,8 +701,8 @@ footer{background:var(--negro);padding:28px 20px;text-align:center;color:rgba(25
       <div class="timer-block"><div class="timer-num" id="ts">00</div><div class="timer-label">Seg</div></div>
     </div>
     <h2>¿Sigues Pagando<br><span>Lo Mismo de Siempre?</span></h2>
-    <p>En 3 minutos puedes tener el sistema completo funcionando. Con tu mismo sueldo. Sin necesitar millones ahorrados. Solo cambiando la estrategia.</p>
-    <a href="#precio" class="btn-main" style="font-size:1.2rem;padding:20px 48px">🏡 SÍ, QUIERO PAGAR MI CASA MÁS RÁPIDO</a>
+    <p>En 3 minutos puedes tener el Pack Hipoteca Inteligente funcionando. Con tu mismo sueldo. Sin necesitar millones ahorrados. Solo cambiando la estrategia.</p>
+    <a href="https://wa.me/573195122754?text=Hola%2C+quiero+pagar+mi+casa+en+poco+tiempo%2C+quiero+la+plantilla+inteligente+de+excel+por+49mil+pesos" target="_blank" class="btn-main" style="font-size:1.2rem;padding:20px 48px">🏡 SÍ, QUIERO PAGAR MI CASA MÁS RÁPIDO</a>
     <div style="margin-top:14px;color:rgba(255,255,255,.4);font-size:.82rem">$49.000 único pago · Acceso inmediato · Garantía 30 días</div>
   </div>
 </section>
@@ -557,13 +711,10 @@ footer{background:var(--negro);padding:28px 20px;text-align:center;color:rgba(25
 <footer>
   <p>© 2026 Todos los derechos reservados.</p>
   <p style="margin-top:6px">Este sitio no es parte del sitio web de Facebook, Meta Inc. ni de Google LLC.</p>
-  <p style="margin-top:6px">Este sitio es solo educativo. Los resultados dependen del flujo de caja disponible y las condiciones específicas de cada crédito.</p>
+  <p style="margin-top:6px">Este sitio es solo educativo. Los resultados dependen de la estrategia aplicada y las condiciones específicas de cada crédito.</p>
 </footer>
 
-<!-- WHATSAPP FLOAT -->
-<a class="wa-float" href="https://wa.me/57" target="_blank" title="Contactar por WhatsApp">
-  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-</a>
+
 
 <script>
 // FAQ
